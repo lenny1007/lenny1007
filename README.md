@@ -40,7 +40,7 @@ AI         Claude (Anthropic API) · Claude Code
 ## Connect
 
 - Website: [lennychen.com](https://lennychen.com)
-- Email: lenny@lennychen.com
+- Email: lenny0929@gmail.com
 
 ---
 
